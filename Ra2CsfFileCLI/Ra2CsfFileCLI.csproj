@@ -18,7 +18,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="SadPencil.Ra2CsfFile" Version="2.2.5" />
+    <PackageReference Include="SadPencil.Ra2CsfFile" Version="3.0.0" />
+    <PackageReference Include="SadPencil.Ra2CsfFile.Ini" Version="3.0.0" />
     <PackageReference Include="System.CommandLine" Version="2.0.14" />
   </ItemGroup>
 
