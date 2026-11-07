@@ -56,6 +56,11 @@ These notes come from the underlying `SadPencil.Ra2CsfFile` library and its INI 
 - Label names must use the library's allowed ASCII character set.
 - The generated `.csf` is semantically equivalent, not byte-for-byte identical to the input, because the library normalizes some CSF structures.
 
+## See Also
+
+- [SadPencil/Ra2CsfToolsGUI](https://github.com/SadPencil/Ra2CsfToolsGUI): A tool editing .csf file with more features available.
+- [SadPencil/Ra2CsfFile](https://github.com/SadPencil/Ra2CsfFile): The underlying library that reads and writes .csf and .ini files.
+
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
